@@ -16,7 +16,7 @@ For the previous example, the room should be named `Deck`, and the light `Deck l
 
 Once you've pressed the button on the Hue Bridge when discovering with Alexa, it will always remember it, even if you try to Forget All, and re-Discover.
 
-The only way to forget it permanently is to do a Factory Reset, which would require setting up all lights, rooms, scenes anew.
+The only way to forget it permanently is to do a Factory Reset, which would require setting up all lights, rooms, scenes anew ([reference](https://www.reddit.com/r/amazonecho/comments/3p05nj/how_can_i_disconnect_my_hue_bridge_from_my_echo/)).
 
 ## Utilities
 
