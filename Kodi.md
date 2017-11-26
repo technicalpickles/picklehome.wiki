@@ -7,6 +7,7 @@
 
 - [Youtube](https://kodi.tv/addon/plugins-video-add-ons/youtube)
 - [Apple TV Aerials Screensavers](https://kodi.tv/addon/screensaver/aerial)
+- [AppTV UI Sounds](https://kodi.tv/addon/gui-sounds/apptv-ui-sounds)
 
 ## Hostname
 
