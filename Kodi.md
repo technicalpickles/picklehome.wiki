@@ -6,6 +6,7 @@
 ## Addons
 
 - [Youtube](https://kodi.tv/addon/plugins-video-add-ons/youtube)
+- [Apple TV Aerials Screensavers](https://kodi.tv/addon/screensaver/aerial)
 
 ## Hostname
 
