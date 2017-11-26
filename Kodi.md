@@ -1,0 +1,16 @@
+## Distro
+
+- [OSMC](https://osmc.tv)
+  - [installation video](https://www.youtube.com/watch?v=DROV2wVdvQg)
+
+## Addons
+
+- [Youtube](https://kodi.tv/addon/plugins-video-add-ons/youtube)
+
+## Hostname
+
+In addition to accessing by IP, it will make a `.local` address you can connect to over SSH, VNC, HTTP, etc. The default would be `osmc.local`.
+
+## SSH
+
+The default username / password is `osmc`/`osmc`
