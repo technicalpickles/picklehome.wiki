@@ -3,6 +3,10 @@
 - [OSMC](https://osmc.tv)
   - [installation video](https://www.youtube.com/watch?v=DROV2wVdvQg)
 
+## Resources
+
+- [Install VNC](https://discourse.osmc.tv/t/howto-install-a-vnc-server-on-the-raspberry-pi/1517)
+
 ## Addons
 
 - [Youtube](https://kodi.tv/addon/plugins-video-add-ons/youtube)
