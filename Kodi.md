@@ -3,9 +3,23 @@
 - [OSMC](https://osmc.tv)
   - [installation video](https://www.youtube.com/watch?v=DROV2wVdvQg)
 
-## Resources
+## Hostname
+
+In addition to accessing by IP, it will make a `.local` address you can connect to over SSH, VNC, HTTP, etc. The default would be `osmc.local`.
+
+This can be changed "in the usual way", ie edit `/etc/hostname`, and restart.
+
+## SSH
+
+The default username / password is `osmc`/`osmc`
+
+## Server setup
+
+Some random things to do once it's up and running:
 
 - [Install VNC](https://discourse.osmc.tv/t/howto-install-a-vnc-server-on-the-raspberry-pi/1517)
+- [Change default user password](https://discourse.osmc.tv/t/change-username-and-password/1021/8)
+- `sudo apt-get install screen vim`
 
 ## Addons
 
@@ -13,10 +27,3 @@
 - [Apple TV Aerials Screensavers](https://kodi.tv/addon/screensaver/aerial)
 - [AppTV UI Sounds](https://kodi.tv/addon/gui-sounds/apptv-ui-sounds)
 
-## Hostname
-
-In addition to accessing by IP, it will make a `.local` address you can connect to over SSH, VNC, HTTP, etc. The default would be `osmc.local`.
-
-## SSH
-
-The default username / password is `osmc`/`osmc`
