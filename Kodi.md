@@ -24,6 +24,7 @@ Some random things to do once it's up and running:
 ## Addons
 
 - [Youtube](https://kodi.tv/addon/plugins-video-add-ons/youtube)
+- [Netflix](https://forum.kodi.tv/showthread.php?tid=254263)
 - [Apple TV Aerials Screensavers](https://kodi.tv/addon/screensaver/aerial)
 - [AppTV UI Sounds](https://kodi.tv/addon/gui-sounds/apptv-ui-sounds)
 
