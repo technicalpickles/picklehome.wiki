@@ -25,6 +25,13 @@ Some random things to do once it's up and running:
 
 - [use jsonrpc to repeat video](https://forum.kodi.tv/showthread.php?tid=157982)
 
+
+## CEC debugging
+
+- http://kodi.wiki/view/Raspberry_Pi_FAQ#TV_is_not_detected_unless_powered_on_first
+- https://raspberrypi.stackexchange.com/questions/8698/how-can-my-raspberry-pi-turn-on-off-my-samsung-tv
+- https://community.home-assistant.io/t/turning-a-tv-on-off-via-kodi-cec-libreelec-no-hass-device-attached/5944
+
 ## Addons
 
 - [Youtube](https://kodi.tv/addon/plugins-video-add-ons/youtube)
