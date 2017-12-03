@@ -21,6 +21,10 @@ Some random things to do once it's up and running:
 - [Change default user password](https://discourse.osmc.tv/t/change-username-and-password/1021/8)
 - `sudo apt-get install screen vim`
 
+## Kodi setup & automation
+
+- [use jsonrpc to repeat video](https://forum.kodi.tv/showthread.php?tid=157982)
+
 ## Addons
 
 - [Youtube](https://kodi.tv/addon/plugins-video-add-ons/youtube)
