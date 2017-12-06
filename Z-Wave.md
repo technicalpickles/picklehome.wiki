@@ -1,3 +1,7 @@
+## Manuals
+
+- [Monoprice Z Wave Plus Smart Plug and Repeater with 2 USB ports](https://downloads.monoprice.com/files/manuals/27481_Manual_170720.pdf)
+
 ## Resources
 
 - https://home-assistant.io/docs/z-wave/
