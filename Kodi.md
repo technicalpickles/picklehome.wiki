@@ -39,11 +39,13 @@ Some random things to do once it's up and running:
 - [Apple TV Aerials Screensavers](https://kodi.tv/addon/screensaver/aerial)
 - [AppTV UI Sounds](https://kodi.tv/addon/gui-sounds/apptv-ui-sounds)
 - [script.json-cec](https://github.com/joshjowen/script.json-cec)
-- 
+- [kodi.screensaver.pimon](https://github.com/timker/kodi.screensaver.pimon)
 
 ## Skins
 
-[Browser](http://xbmc-skins.com/skins/versions/v17-krypton-43)
+[Browse skins](http://xbmc-skins.com/skins/versions/v17-krypton-43)
 
-Note: several of these don't support mouse support, which is annoying over VNC. Many also have big images for background, which again, is annoying over VNC.
+Several of these don't support mouse support, which is annoying over VNC. Many also have big images for background, which again, is annoying over VNC.
+
+Box seems relatively minimal?
 
