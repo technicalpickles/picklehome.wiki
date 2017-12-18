@@ -17,7 +17,7 @@ Swipe to the left to show the Device List. The mac address is shown right there.
 
 ### IP address
 
-Not in the mobile app. Figure it out from your router or `nmap` 😂 
+Not in the mobile app. Figure it out from your router or `nmap -n -sn 10.0.0.0/24` (it will list vendor as Broadlink, fortunately) 😂 
 
 ### Firmware updates
 
