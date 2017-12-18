@@ -25,8 +25,9 @@ Some random things to do once it's up and running:
 
 - [use jsonrpc to repeat video](https://forum.kodi.tv/showthread.php?tid=157982)
 
-
 ## CEC debugging
+
+Not that I got it working reliably for turning off...:
 
 - http://kodi.wiki/view/Raspberry_Pi_FAQ#TV_is_not_detected_unless_powered_on_first
 - https://raspberrypi.stackexchange.com/questions/8698/how-can-my-raspberry-pi-turn-on-off-my-samsung-tv
@@ -35,8 +36,6 @@ Some random things to do once it's up and running:
 ## Addons
 
 - [Youtube](https://kodi.tv/addon/plugins-video-add-ons/youtube)
-- [Netflix](https://forum.kodi.tv/showthread.php?tid=254263)
-- [Apple TV Aerials Screensavers](https://kodi.tv/addon/screensaver/aerial)
 - [AppTV UI Sounds](https://kodi.tv/addon/gui-sounds/apptv-ui-sounds)
 - [script.json-cec](https://github.com/joshjowen/script.json-cec)
 - [kodi.screensaver.pimon](https://github.com/timker/kodi.screensaver.pimon)
@@ -47,5 +46,4 @@ Some random things to do once it's up and running:
 
 Several of these don't support mouse support, which is annoying over VNC. Many also have big images for background, which again, is annoying over VNC.
 
-Box seems relatively minimal?
-
+"Box" is pretty minimal, supports mouse, and doesn't take too long to view over VNC
