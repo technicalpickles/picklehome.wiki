@@ -1,3 +1,7 @@
+## Routines
+
+There seems to be a limitation on what Smart Home things you can control from a routine. Devices sure, but scenes, it seems only `ACTIVITY_TRIGGER` are controllable, not `SCENE_TRIGGER`
+
 ## Smart Home Groups
 
 The [Alexa docs for creating smart home groups](https://www.amazon.com/gp/help/customer/display.html?nodeId=201749250) gives a good overview. Of particular interest:
