@@ -28,3 +28,12 @@ There are periodically firmware updates, and they only can be done through the m
 - If you haven't added any remotes, it may prompt you to do so now. Ignore and tap back if that's the case
 - Tap the gear icon, then 'Device info'
 - Tape 'Firmware update'
+
+## Device IR Code Database
+
+- https://irdb.globalcache.com/Home/Database
+   - sign up for account
+   - find your device
+   - find codes you want
+   - receive email with the codes
+   - convert to [base64](http://tomeko.net/online_tools/hex_to_base64.php?lang=en1)
