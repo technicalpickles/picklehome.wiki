@@ -2,6 +2,7 @@
 
 - [OSMC](https://osmc.tv)
   - [installation video](https://www.youtube.com/watch?v=DROV2wVdvQg)
+- [LibreElec]()
 
 ## Hostname
 
@@ -11,7 +12,7 @@ This can be changed "in the usual way", ie edit `/etc/hostname`, and restart.
 
 ## SSH
 
-The default username / password is `osmc`/`osmc`
+The default username / password is `root`/`libreelec`
 
 ## Server setup
 
@@ -20,6 +21,7 @@ Some random things to do once it's up and running:
 - [Install VNC](https://discourse.osmc.tv/t/howto-install-a-vnc-server-on-the-raspberry-pi/1517)
 - [Change default user password](https://discourse.osmc.tv/t/change-username-and-password/1021/8)
 - `sudo apt-get install screen vim`
+- [Setup VNC server on Kodi using Raspberry Pi3](https://mrmodder.com/setup-vnc-server-on-kodi-using-raspberry-pi3/)
 
 ## Kodi setup & automation
 
