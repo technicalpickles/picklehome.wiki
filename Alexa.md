@@ -22,3 +22,9 @@ Ideally, groups should have logical names of the rooms they are in, ie Kitchen, 
   - create group Kitchen
 
 The downside to the last example is that "Forget All" devices is that you'd have to do the name shuffling again.
+
+## Names to avoid
+
+- Outside
+  - ie don't name a light group "Outside", because then asking "alexa, what's the weather outside" will not work 😅 
+  - alternative: exterior
