@@ -34,21 +34,30 @@ Most retailers have their own rewards program, credit card, and mobile apps. Sig
 
 ### Amazon
 
-- 5% store cred back w/ Amazon Store Card
+Big sales:
+
+- Prime Day
+
+
+Earn 5% store credit back w/ Amazon Store Card or Amazon Rewards Visa.
 
 ### Target
 
-- 5% credit back w/ Red Card
+5% discount w/ Red Card
 
 ### Best Buy
 
-If you make a (really) big purchase, or many over the course of the year, you are m
+If you make a (really) big purchase, or many over the course of the year, you are likely to spend enough to become "Elite" in their [rewards program](https://www.bestbuy.com/site/clp/my-best-buy/pcmcat309300050007.c?id=pcmcat309300050007).
 
 Thanksgiving week, there is early access to Black Friday Deals for Elite members that starts the week off.
+
+They offer [price matching](https://www.bestbuy.com/site/help-topics/best-buy-price-match-guarantee/pcmcat297300050000.c?id=pcmcat297300050000)
 
 ### Home Depot
 
 Sometimes deals will come up at specific stores. You can change your preferred store to that one, but still have the item shipped.
+
+They do offer [price matching](https://www.homedepot.com/c/PM_New_Lower_Price)
 
 ### Bed, Bath, and Beyond
 
