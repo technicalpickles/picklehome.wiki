@@ -1,0 +1,3 @@
+- [Use Home Sharing to share iTunes content with other devices](https://support.apple.com/en-us/HT202190)
+- [‘This content can’t be played on this Apple TV’ Error Fix](https://macreports.com/this-content-cant-be-played-on-this-apple-tv-error-fix/)
+  - note: seems you can turn quick start back on after confirming it working
