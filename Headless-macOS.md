@@ -7,3 +7,4 @@
 ## Resources
 
 - [Setting up a Mac mini as a “headless” server](https://www.jtbullitt.com/tech/mac/mac-standalone.html)
+- http://displaymenu.milchimgemuesefach.de
