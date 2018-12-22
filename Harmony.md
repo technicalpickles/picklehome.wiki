@@ -1,0 +1,1 @@
+- [XMPP Beta Program](https://community.logitech.com/s/question/0D55A00008D4bZ4SAJ/harmony-hub-firmware-update-fixes-vulnerabilities)
