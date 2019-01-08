@@ -1,4 +1,11 @@
+### Power cords
 
+Blueloung makes this great little boxes. They come in a few sizes, and fit a powerstrip. This lets you stuff all the power cords plugged into it in a nice and neat box:
+
+- <a target="_blank" href="https://www.amazon.com/gp/product/B007R4TPQ2/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B007R4TPQ2&linkCode=as2&tag=classactcompu-20&linkId=27d2f34574a4f5702c0e6a0bf2fdc081">Bluelounge CableBox Mini Cable Management with Small Surge Protector, Black (CBM-BL)</a><img src="//ir-na.amazon-adsystem.com/e/ir?t=classactcompu-20&l=am2&o=1&a=B007R4TPQ2" width="1" height="1" border="0" alt="" style="border:none !important; margin:0px !important;" />
+- <a target="_blank" href="https://www.amazon.com/gp/product/B0019T0JA2/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B0019T0JA2&linkCode=as2&tag=classactcompu-20&linkId=369c09371fcb249735ba34b6bde3a685">Bluelounge CableBox Cable and Cord Management System,Black</a><img src="//ir-na.amazon-adsystem.com/e/ir?t=classactcompu-20&l=am2&o=1&a=B0019T0JA2" width="1" height="1" border="0" alt="" style="border:none !important; margin:0px !important;" />
+
+The regular sized one doesn't seem they are quite as easily available on Amazon anymore, unfortunately.
 
 ### PoE splitters
 
