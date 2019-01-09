@@ -2,7 +2,7 @@
 
 ### Attaching
 
-[Blu Tack](https://www.amazon.com/Blu-Tack-060968-Reusable-Adhesive-75g/dp/B001FGLX72) (or similar sticky-tack) is strong enough to hold it in place, while determining best location to place.
+<a target="_blank" href="https://www.amazon.com/gp/product/B001FGLX72/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B001FGLX72&linkCode=as2&tag=classactcompu-20&linkId=f2c3c303787d622d9866e0215f9eda57">Blu-Tack</a><img src="//ir-na.amazon-adsystem.com/e/ir?t=classactcompu-20&l=am2&o=1&a=B001FGLX72" width="1" height="1" border="0" alt="" style="border:none !important; margin:0px !important;" /> (or similar sticky-tack) is strong enough to hold it in place, while determining best location to place.
 
 It does work well for long-term use, but it might also take the paint off if, say, an overly curious 👶 tries to pull it down.
 
