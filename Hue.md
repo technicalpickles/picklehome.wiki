@@ -24,6 +24,13 @@ The only way to forget it permanently is to do a Factory Reset, which would requ
 
 > Philips Hue lights are more fun with iConnectHue – the best iPhone- and iPad app to manage your Hue-Lights. Play with colors, effects and animations easy as pie! Enhance switches like Hue Tap, Hue Dimmer and Motion Sensor with multiple functions such as brightness, presets, switch on/off or even optional color-animations. iConnectHue can use intelligent timers to activate Hue-Lamps at sunrise, sunset or any defined time – you can even let a timer recognize if you are at home. A sleep timer is ready to go with just two taps! The group-feature comes in handy to organize multiple Hue-Systems. iConnectHue brings you an ultimate feature-set packed in a clean and intuitive interface to give you a fantastic user-experience with Philips Hue.
 
+## debugging iOS app
+
+- restart the app
+- uninstall and reinstall app
+- https://nicebrains.com/technology/philips-hue-bridge-wont-connect/
+- https://appolicious.com/how-to-clear-app-cache-and-data-on-ios/
+
 
 
 ## Notes from maddox
