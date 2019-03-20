@@ -15,6 +15,12 @@ unifi:
     - "1900:1900/udp"
 ```
 
+## Map
+
+Use the Map feature to place your devices to see your coverage, and place "virtual" devices to figure out how to fill out dead zones.
+
+If you don't already have a floor plan, [magicplan](https://www.magicplan.app/) makes it easy to get started using just a smart phone. Note: you may need to pay a premium to be able to export it as an image to use with Unifi.
+
 ## Resources
 
 - [DuckDNS configuration on USG](https://community.ubnt.com/t5/UniFi-Wireless/DuckDNS-configuration-on-USG/td-p/1609888)
