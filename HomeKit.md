@@ -1,2 +1,2 @@
 - [HomeKit Accessory Protocol Specification (Non-Commercial Version) - Support - Apple Developer](https://developer.apple.com/support/homekit-accessory-protocol/)
-- [/r/HomeKit - troubleshooting HomeKithttps://www.reddit.com/r/HomeKit/comments/a3iwwj/troubleshooting_homekit_what_tools_to_use_and_how/)
+- [/r/HomeKit - troubleshooting HomeKit](https://www.reddit.com/r/HomeKit/comments/a3iwwj/troubleshooting_homekit_what_tools_to_use_and_how/)
