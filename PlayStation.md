@@ -3,6 +3,7 @@
 ## PS4
 
 - use wired ethernet
+- Settings -> Remote Play Connection Settings -> Enable Remote Play (checked) -> Connect Directly with PS Vita/PS TV (uncheck)
 - disable "Direct Connect"
 
 ## macOS / Windows
