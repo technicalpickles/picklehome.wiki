@@ -8,7 +8,7 @@
 
 ## macOS / Windows
 
-- download [PS4 Remote Play app](https://remoteplay.dl.playstation.net/remoteplay/lang/en/index.html
+- download [PS4 Remote Play app](https://remoteplay.dl.playstation.net/remoteplay/lang/en/index.html)
 - use wired ethernet as much as possible
 - you'll need to connect a PS4 remote in via USB to connect
 
