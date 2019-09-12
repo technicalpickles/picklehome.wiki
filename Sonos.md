@@ -34,3 +34,5 @@ You can disable the Auto-Optimize Network feature under the site settings.
 
 Settings > Site > Auto-Optimize Network
 ```
+
+Courtesy of @fermion in from an exchange with Sonos support
