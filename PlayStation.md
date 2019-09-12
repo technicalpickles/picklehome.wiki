@@ -23,4 +23,4 @@ See [this thread](https://www.neogaf.com/threads/fixing-97-of-vitas-wi-fi-proble
 
 ## Networking
 
-See Multicast under [[Sonos]]
+See Multicast under [[Unifi]]
