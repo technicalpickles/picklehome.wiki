@@ -1,0 +1,4 @@
+- Dumb fans with RF control
+  - https://www.homedepot.com/p/Bond-Smart-Wi-Fi-Ceiling-Fan-Remote-Hub-BD-1000/302904473
+- Smart
+  - https://www.bigassfans.com/fans/haiku/
