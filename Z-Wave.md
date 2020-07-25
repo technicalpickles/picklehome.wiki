@@ -1,6 +1,7 @@
 ## Manuals
 
 - [Monoprice Z Wave Plus Smart Plug and Repeater with 2 USB ports](https://downloads.monoprice.com/files/manuals/27481_Manual_170720.pdf)
+- [Aeotec Range Extender 6](https://aeotec.freshdesk.com/support/solutions/articles/6000162370-range-extender-6-user-guide-)
 
 ## Resources
 
